@@ -19,7 +19,6 @@
   }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background: #f8f9fa; color: var(--default-fg); font-size: 14px; line-height: 1.65; }
 
-  /* HEADER */
   header {
     position: fixed; top: 0; left: 0; right: 0; height: var(--header-h);
     background: var(--primary); color: #fff;
@@ -30,7 +29,6 @@
   header .logo { font-size: 15px; font-weight: 600; letter-spacing: .01em; }
   header .sub  { font-size: 12px; opacity: .7; margin-left: 4px; }
 
-  /* SIDEBAR */
   nav {
     position: fixed; top: var(--header-h); left: 0; bottom: 0; width: var(--sidebar-w);
     background: #fff; border-right: 1px solid var(--border);
@@ -46,24 +44,19 @@
   .nav-item.active { color: var(--primary); background: var(--primary-light); font-weight: 700; }
   .nav-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
 
-  /* CONTENT */
   main { margin-left: var(--sidebar-w); margin-top: var(--header-h); padding: 36px 48px 64px; max-width: calc(var(--sidebar-w) + 860px); }
   .page { display: none; }
   .page.active { display: block; }
 
-  /* PAGE HEADER */
   .page-header { margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
   .page-tag { font-size: 11px; font-weight: 700; color: var(--primary); background: var(--primary-light); padding: 3px 10px; border-radius: 20px; font-family: monospace; display: inline-block; margin-bottom: 10px; }
   .page-header h1 { font-size: 1.45rem; font-weight: 300; color: var(--default-fg); }
   .page-header p  { font-size: 13px; color: var(--muted); margin-top: 5px; }
 
-  /* SECTIONS */
   h2 { font-size: 1.1rem; font-weight: 600; color: var(--primary); margin: 32px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
   h3 { font-size: .95rem; font-weight: 700; margin: 20px 0 8px; color: var(--default-fg); }
-
   p { margin-bottom: 10px; }
 
-  /* CODE */
   .code-block {
     background: var(--code-bg); border-radius: 6px; overflow: hidden;
     margin: 10px 0 18px; font-size: 13px; position: relative;
@@ -87,15 +80,13 @@
   }
   .copy-btn:hover { background: rgba(255,255,255,.2); color: #fff; }
 
-  /* DAX syntax highlight (simple) */
-  .kw  { color: #c792ea; }   /* keywords: VAR, RETURN, IF, SWITCH */
-  .fn  { color: #82aaff; }   /* functions: SUM, CALCULATE... */
-  .str { color: #c3e88d; }   /* strings */
-  .num { color: #f78c6c; }   /* numbers */
-  .cmt { color: #546e7a; font-style: italic; }   /* comments */
-  .tbl { color: #ffcb6b; }   /* table/column refs */
+  .kw  { color: #c792ea; }
+  .fn  { color: #82aaff; }
+  .str { color: #c3e88d; }
+  .num { color: #f78c6c; }
+  .cmt { color: #546e7a; font-style: italic; }
+  .tbl { color: #ffcb6b; }
 
-  /* ADMONITION */
   .adm { border-radius: 5px; margin: 14px 0; font-size: 13.5px; overflow: hidden; }
   .adm-title { padding: 7px 12px; font-weight: 700; font-size: 12px; display: flex; align-items: center; gap: 6px; }
   .adm-body  { padding: 10px 14px; line-height: 1.65; }
@@ -106,25 +97,34 @@
   .adm.warning { border-left: 4px solid #ff9100; background: #fff8f0; }
   .adm.warning .adm-title { background: #ffeedd; color: #c67000; }
 
-  /* TABLE */
   .data-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0 20px; }
   .data-table thead th { background: var(--primary); color: #fff; padding: 9px 14px; text-align: left; font-weight: 500; font-size: 11px; letter-spacing: .05em; text-transform: uppercase; }
   .data-table tbody td { padding: 9px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
   .data-table tbody tr:hover td { background: var(--primary-light); }
 
-  /* BADGE */
   .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 600; }
   .badge-col { background: #e1f5ee; color: #0F6E56; }
   .badge-mea { background: #e6eef8; color: #1B3A6B; }
-  .badge-viz { background: #faece7; color: #E8611A; }
 
-  /* STEP */
   .steps { display: flex; flex-direction: column; gap: 14px; margin: 14px 0; }
   .step { display: flex; gap: 14px; align-items: flex-start; }
   .step-num { width: 26px; height: 26px; border-radius: 50%; background: var(--primary); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
   .step-body { flex: 1; }
   .step-body strong { display: block; margin-bottom: 3px; font-size: 13.5px; }
   .step-body p { font-size: 13px; color: rgba(0,0,0,.65); margin: 0; }
+
+  /* COLOR SWATCHES */
+  .color-grid { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 20px; }
+  .swatch { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--border); border-radius: 7px; padding: 8px 12px; min-width: 220px; flex: 1; cursor: pointer; transition: box-shadow .15s; }
+  .swatch:hover { box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+  .swatch-box { width: 36px; height: 36px; border-radius: 6px; flex-shrink: 0; border: 1px solid rgba(0,0,0,.08); }
+  .swatch-info { flex: 1; }
+  .swatch-name { font-size: 12px; font-weight: 600; color: var(--default-fg); }
+  .swatch-hex  { font-size: 11px; color: var(--muted); font-family: monospace; margin-top: 2px; }
+  .swatch-role { font-size: 10px; color: #888; margin-top: 2px; }
+  .swatch-copy { font-size: 10px; color: #aaa; padding: 2px 6px; border: 1px solid #ddd; border-radius: 3px; }
+
+  .divider { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 </style>
 </head>
 <body>
@@ -137,6 +137,7 @@
 <nav id="sidebar">
   <div class="nav-section">Bắt đầu</div>
   <div class="nav-item active" data-page="p0"><span class="nav-dot" style="background:#1B3A6B"></span>Tổng quan</div>
+  <div class="nav-item" data-page="pbg"><span class="nav-dot" style="background:#F7F6F3;border:1px solid #ccc"></span>Background & màu nền</div>
 
   <div class="nav-section">Calculated Columns</div>
   <div class="nav-item" data-page="p1"><span class="nav-dot" style="background:#7c4dff"></span>Quarter Label</div>
@@ -206,6 +207,198 @@
   </table>
 </div>
 
+<!-- PAGE BG: BACKGROUND & MÀU NỀN -->
+<div class="page" id="pbg">
+  <div class="page-header">
+    <span class="page-tag">BACKGROUND & MÀU NỀN</span>
+    <h1>Bảng màu toàn bộ dashboard</h1>
+    <p>Tất cả màu lấy từ file HTML gốc · Click swatch để copy mã hex</p>
+  </div>
+
+  <h2>Màu nền trang (Report Page Background)</h2>
+  <p>Vào Power BI → Format page → Canvas background</p>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#F7F6F3">
+      <div class="swatch-box" style="background:#F7F6F3"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Page Background</div>
+        <div class="swatch-hex">#F7F6F3</div>
+        <div class="swatch-role">Nền toàn trang · rgb(247,246,243)</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FFFFFF">
+      <div class="swatch-box" style="background:#FFFFFF;border:1px solid #ddd"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Card / Visual Background</div>
+        <div class="swatch-hex">#FFFFFF</div>
+        <div class="swatch-role">Nền từng visual card</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#F5F4F1">
+      <div class="swatch-box" style="background:#F5F4F1"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Gray 100</div>
+        <div class="swatch-hex">#F5F4F1</div>
+        <div class="swatch-role">Nền table header / hover row</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
+
+  <h2>Màu chữ</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#1A1A18">
+      <div class="swatch-box" style="background:#1A1A18"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Text Primary</div>
+        <div class="swatch-hex">#1A1A18</div>
+        <div class="swatch-role">Chữ chính, tiêu đề</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#5F5E5A">
+      <div class="swatch-box" style="background:#5F5E5A"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Text Muted</div>
+        <div class="swatch-hex">#5F5E5A</div>
+        <div class="swatch-role">Chữ phụ, label, sub-title</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
+
+  <h2>Màu semantic (dùng xuyên suốt tất cả charts)</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#1B3A6B">
+      <div class="swatch-box" style="background:#1B3A6B"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Navy — Kế hoạch</div>
+        <div class="swatch-hex">#1B3A6B</div>
+        <div class="swatch-role">Bar KH · Line KH lũy kế · Slicer active</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#E8611A">
+      <div class="swatch-box" style="background:#E8611A"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Orange — Thực tế / Vượt KH</div>
+        <div class="swatch-hex">#E8611A</div>
+        <div class="swatch-role">Line TT · Donut Vượt KH · % TH card · Bar quý vượt</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#0F6E56">
+      <div class="swatch-box" style="background:#0F6E56"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Green — Đạt KH (≥90%)</div>
+        <div class="swatch-hex">#0F6E56</div>
+        <div class="swatch-role">Donut Đạt · Chênh lệch dương · Bar quý đạt</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#A32D2D">
+      <div class="swatch-box" style="background:#A32D2D"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Red — Dưới KH</div>
+        <div class="swatch-hex">#A32D2D</div>
+        <div class="swatch-role">Donut Dưới KH · Chênh lệch âm · Bar quý thiếu</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#BA7517">
+      <div class="swatch-box" style="background:#BA7517"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Amber — Tháng cao nhất</div>
+        <div class="swatch-hex">#BA7517</div>
+        <div class="swatch-role">KPI Card "Tháng cao nhất" · giá trị đặc biệt</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#C0D8F0">
+      <div class="swatch-box" style="background:#C0D8F0"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Light Blue — Chờ TT</div>
+        <div class="swatch-hex">#C0D8F0</div>
+        <div class="swatch-role">Donut Chờ TT · trạng thái pending</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
+
+  <h2>Màu nền nhạt (pale) — dùng cho badge và tag</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#E6EEF8">
+      <div class="swatch-box" style="background:#E6EEF8"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Navy Pale</div>
+        <div class="swatch-hex">#E6EEF8</div>
+        <div class="swatch-role">Badge "Chờ TT" background · tag KH</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#E1F5EE">
+      <div class="swatch-box" style="background:#E1F5EE"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Green Pale</div>
+        <div class="swatch-hex">#E1F5EE</div>
+        <div class="swatch-role">Badge "Đạt" background · chênh lệch dương</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FCEBEB">
+      <div class="swatch-box" style="background:#FCEBEB"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Red Pale</div>
+        <div class="swatch-hex">#FCEBEB</div>
+        <div class="swatch-role">Badge "Dưới KH" background · chênh lệch âm</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FAECE7">
+      <div class="swatch-box" style="background:#FAECE7"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Orange Pale</div>
+        <div class="swatch-hex">#FAECE7</div>
+        <div class="swatch-role">Badge "Vượt KH" background</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FAEEDA">
+      <div class="swatch-box" style="background:#FAEEDA"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Amber Pale</div>
+        <div class="swatch-hex">#FAEEDA</div>
+        <div class="swatch-role">Badge amber background</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
+
+  <h2>Màu chart axis & grid</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#888888">
+      <div class="swatch-box" style="background:#888888"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Axis Tick Color</div>
+        <div class="swatch-hex">#888888</div>
+        <div class="swatch-role">Màu chữ trục X, Y trên tất cả chart</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#0D0D0D0D">
+      <div class="swatch-box" style="background:rgba(0,0,0,0.05);border:1px solid #eee"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Grid Line</div>
+        <div class="swatch-hex">rgba(0,0,0,0.05)</div>
+        <div class="swatch-role">Đường grid ngang trục Y · rất mờ</div>
+      </div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
+</div>
+
 <!-- PAGE 1: CALCULATED COLUMN -->
 <div class="page" id="p1">
   <div class="page-header">
@@ -250,7 +443,7 @@
     <span class="tbl">'CP mua sắm trang thiết bị, khác (Template Đầu tư xây dựng)'</span>[<span class="tbl">Kế hoạch</span>] <> <span class="fn">BLANK</span>()
 )</pre>
   </div>
-  <p>Format: <strong>Decimal Number</strong>, 2 chữ số thập phân, đơn vị tỷ đồng.</p>
+  <p>Format: <strong>Decimal Number</strong>, 2 chữ số thập phân.</p>
 
   <h2>2 · Tổng Thực Tế</h2>
   <div class="code-block">
@@ -264,7 +457,6 @@
   </div>
 
   <h2>3 · Chênh Lệch TT vs KH</h2>
-  <p>Hiển thị dưới KPI Tổng Thực Tế dạng badge +/- (tương đương badge ▲▼ trong HTML).</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c4">Copy</button>
@@ -303,8 +495,7 @@
 )</pre>
   </div>
 
-  <h2>5b · Số Tháng Có KH (mẫu số)</h2>
-  <p>Dùng để hiển thị "X / Y tháng có KH" trong tooltip hoặc sub-label.</p>
+  <h2>5b · Số Tháng Có KH</h2>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c7">Copy</button>
@@ -332,7 +523,6 @@
   </div>
 
   <h2>6b · Tháng Cao Nhất Label</h2>
-  <p>Hiển thị sub-label dưới KPI card "Tháng cao nhất" — trả về tên tháng có TT lớn nhất.</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c9">Copy</button>
@@ -344,7 +534,41 @@
         <span class="tbl">'CP mua sắm trang thiết bị, khác (Template Đầu tư xây dựng)'</span>[<span class="tbl">Thực tế</span>] = _peak_val
     )</pre>
   </div>
-  <p>Dùng measure này trong <strong>Card visual</strong> phụ ngay dưới KPI Thực Tế Cao Nhất, hoặc đặt vào Tooltip.</p>
+
+  <hr class="divider">
+  <h2>Màu KPI Cards</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#1A1A18">
+      <div class="swatch-box" style="background:#1A1A18"></div>
+      <div class="swatch-info"><div class="swatch-name">Tổng Kế Hoạch</div><div class="swatch-hex">#1A1A18</div><div class="swatch-role">Màu chữ giá trị · mặc định</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#0F6E56">
+      <div class="swatch-box" style="background:#0F6E56"></div>
+      <div class="swatch-info"><div class="swatch-name">Tổng Thực Tế</div><div class="swatch-hex">#0F6E56</div><div class="swatch-role">Màu chữ giá trị · xanh lá</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#E8611A">
+      <div class="swatch-box" style="background:#E8611A"></div>
+      <div class="swatch-info"><div class="swatch-name">% Thực Hiện</div><div class="swatch-hex">#E8611A</div><div class="swatch-role">Màu chữ giá trị · cam</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#BA7517">
+      <div class="swatch-box" style="background:#BA7517"></div>
+      <div class="swatch-info"><div class="swatch-name">Tháng Cao Nhất</div><div class="swatch-hex">#BA7517</div><div class="swatch-role">Màu chữ giá trị · amber</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#0F6E56">
+      <div class="swatch-box" style="background:#E1F5EE"></div>
+      <div class="swatch-info"><div class="swatch-name">Badge TT vượt KH</div><div class="swatch-hex">Nền #E1F5EE · Chữ #0F6E56</div><div class="swatch-role">Badge ▲ khi TT > KH</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#A32D2D">
+      <div class="swatch-box" style="background:#FCEBEB"></div>
+      <div class="swatch-info"><div class="swatch-name">Badge TT thiếu KH</div><div class="swatch-hex">Nền #FCEBEB · Chữ #A32D2D</div><div class="swatch-role">Badge ▼ khi TT &lt; KH</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
 </div>
 
 <!-- PAGE 3: CHART 1 -->
@@ -356,7 +580,6 @@
   </div>
 
   <h2>Measure Chart KH (bar)</h2>
-  <p>Trả về BLANK cho tháng không có dữ liệu nào — giúp ẩn tháng trống khỏi chart.</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c10">Copy</button>
@@ -372,7 +595,6 @@
   </div>
 
   <h2>Measure Chart TT (line)</h2>
-  <p>Trả về BLANK khi tháng chưa có TT → line sẽ đứt đoạn (spanGaps: false), không nối xuống 0.</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c11">Copy</button>
@@ -392,9 +614,33 @@
     <div class="adm-body">
       Visual: <strong>Line and Clustered Column Chart</strong><br>
       X-axis: cột <code>Tháng</code> → Format: <code>MM/yyyy</code><br>
-      Column Y-axis: <code>Chart KH</code><br>
-      Line Y-axis: <code>Chart TT</code><br>
-      Visual-level filter: <code>Chart KH is not blank OR Chart TT is not blank</code> → ẩn tháng hoàn toàn trống
+      Column Y-axis: <code>Chart KH</code> · Line Y-axis: <code>Chart TT</code><br>
+      Visual-level filter: <code>Chart KH is not blank OR Chart TT is not blank</code>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <h2>Màu Chart 1</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#1B3A6B">
+      <div class="swatch-box" style="background:rgba(27,58,107,0.72)"></div>
+      <div class="swatch-info"><div class="swatch-name">Bar — Kế Hoạch</div><div class="swatch-hex">rgba(27,58,107,0.72)</div><div class="swatch-role">Màu cột KH · opacity 72%</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#E8611A">
+      <div class="swatch-box" style="background:#E8611A"></div>
+      <div class="swatch-info"><div class="swatch-name">Line — Thực Tế</div><div class="swatch-hex">#E8611A</div><div class="swatch-role">Màu đường TT · point fill · border</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FAECE7">
+      <div class="swatch-box" style="background:rgba(232,97,26,0.07)"></div>
+      <div class="swatch-info"><div class="swatch-name">Area fill — TT</div><div class="swatch-hex">rgba(232,97,26,0.07)</div><div class="swatch-role">Nền vùng dưới đường TT · rất mờ</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FFFFFF">
+      <div class="swatch-box" style="background:#fff;border:1px solid #ddd"></div>
+      <div class="swatch-info"><div class="swatch-name">Point Border</div><div class="swatch-hex">#FFFFFF</div><div class="swatch-role">Viền trắng của data point TT</div></div>
+      <span class="swatch-copy">Copy</span>
     </div>
   </div>
 </div>
@@ -410,12 +656,11 @@
   <div class="adm warning">
     <div class="adm-title">Lưu ý về Donut chart trong Power BI</div>
     <div class="adm-body">Power BI Pie/Donut chart không nhận nhiều measures trực tiếp. Có 2 cách:<br>
-    <strong>Cách 1 (đơn giản):</strong> Dùng 4 Card visuals xếp ngang thay Donut — dễ làm hơn, vẫn đủ thông tin.<br>
-    <strong>Cách 2:</strong> Tạo bảng tĩnh "Trạng Thái" rồi dùng measure switch. Bạn muốn dùng cách nào thì cho tôi biết để hướng dẫn tiếp.</div>
+    <strong>Cách 1 (đơn giản):</strong> Dùng 4 Card visuals xếp ngang — dễ làm hơn, vẫn đủ thông tin.<br>
+    <strong>Cách 2:</strong> Tạo bảng tĩnh "Trạng Thái" rồi dùng measure switch. Cho tôi biết muốn cách nào để hướng dẫn tiếp.</div>
   </div>
 
   <h2>Donut Vượt KH</h2>
-  <p>Tháng có TT/KH ≥ 100%</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c12">Copy</button>
@@ -434,7 +679,6 @@
   </div>
 
   <h2>Donut Đạt</h2>
-  <p>Tháng có 90% ≤ TT/KH &lt; 100%</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c13">Copy</button>
@@ -457,7 +701,6 @@
   </div>
 
   <h2>Donut Dưới KH</h2>
-  <p>Tháng có TT/KH &lt; 90%</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c14">Copy</button>
@@ -476,7 +719,6 @@
   </div>
 
   <h2>Donut Chờ TT</h2>
-  <p>Tháng có KH nhưng chưa có TT</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c15">Copy</button>
@@ -488,6 +730,36 @@
         <span class="fn">ISBLANK</span>(<span class="tbl">'CP mua sắm trang thiết bị, khác (Template Đầu tư xây dựng)'</span>[<span class="tbl">Thực tế</span>])
     )
 )</pre>
+  </div>
+
+  <hr class="divider">
+  <h2>Màu Chart 2 — Donut</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#E8611A">
+      <div class="swatch-box" style="background:#E8611A"></div>
+      <div class="swatch-info"><div class="swatch-name">Vượt KH</div><div class="swatch-hex">#E8611A</div><div class="swatch-role">Slice cam · TT/KH ≥ 100%</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#0F6E56">
+      <div class="swatch-box" style="background:#0F6E56"></div>
+      <div class="swatch-info"><div class="swatch-name">Đạt (≥90%)</div><div class="swatch-hex">#0F6E56</div><div class="swatch-role">Slice xanh · 90% ≤ TT/KH &lt; 100%</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#A32D2D">
+      <div class="swatch-box" style="background:#A32D2D"></div>
+      <div class="swatch-info"><div class="swatch-name">Dưới KH</div><div class="swatch-hex">#A32D2D</div><div class="swatch-role">Slice đỏ · TT/KH &lt; 90%</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#C0D8F0">
+      <div class="swatch-box" style="background:#C0D8F0"></div>
+      <div class="swatch-info"><div class="swatch-name">Chờ TT</div><div class="swatch-hex">#C0D8F0</div><div class="swatch-role">Slice xanh nhạt · có KH, chưa có TT</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FFFFFF">
+      <div class="swatch-box" style="background:#fff;border:1px solid #ddd"></div>
+      <div class="swatch-info"><div class="swatch-name">Border giữa các slice</div><div class="swatch-hex">#FFFFFF</div><div class="swatch-role">borderColor · borderWidth: 2px</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
   </div>
 </div>
 
@@ -517,7 +789,6 @@
   </div>
 
   <h2>Lũy Kế TT</h2>
-  <p>Trả về BLANK nếu tháng đó chưa có TT → line đứt đoạn, không nối xuống 0.</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c17">Copy</button>
@@ -550,10 +821,28 @@
   <div class="adm note">
     <div class="adm-title">Setup Visual</div>
     <div class="adm-body">
-      Visual: <strong>Line Chart</strong><br>
-      X-axis: cột <code>Tháng</code> → Format: <code>MM/yyyy</code><br>
-      Values: <code>Lũy Kế KH</code> và <code>Lũy Kế TT</code><br>
-      Format → Lines → chỉnh <code>Lũy Kế KH</code> thành stroke dashed (Stroke style: Dashed)
+      Visual: <strong>Line Chart</strong> · X-axis: <code>Tháng</code> (MM/yyyy) · Values: <code>Lũy Kế KH</code> và <code>Lũy Kế TT</code><br>
+      Format → Lines → chỉnh <code>Lũy Kế KH</code> thành Stroke style: <strong>Dashed</strong>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <h2>Màu Chart 3 — Lũy Kế</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#1B3A6B">
+      <div class="swatch-box" style="background:#1B3A6B"></div>
+      <div class="swatch-info"><div class="swatch-name">Line KH tích lũy</div><div class="swatch-hex">#1B3A6B</div><div class="swatch-role">Đường dashed · point fill · navy</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#E8611A">
+      <div class="swatch-box" style="background:#E8611A"></div>
+      <div class="swatch-info"><div class="swatch-name">Line TT tích lũy</div><div class="swatch-hex">#E8611A</div><div class="swatch-role">Đường solid · point fill · cam</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#FAECE7">
+      <div class="swatch-box" style="background:rgba(232,97,26,0.07)"></div>
+      <div class="swatch-info"><div class="swatch-name">Area fill TT</div><div class="swatch-hex">rgba(232,97,26,0.07)</div><div class="swatch-role">Nền vùng dưới đường TT · fill:true</div></div>
+      <span class="swatch-copy">Copy</span>
     </div>
   </div>
 </div>
@@ -580,12 +869,26 @@
 )</pre>
   </div>
 
+  <hr class="divider">
+  <h2>Màu Chart 4 — Chênh Lệch</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#0F6E56">
+      <div class="swatch-box" style="background:rgba(15,110,86,0.75)"></div>
+      <div class="swatch-info"><div class="swatch-name">Bar dương (TT &gt; KH)</div><div class="swatch-hex">rgba(15,110,86,0.75)</div><div class="swatch-role">Chênh lệch ≥ 0 · xanh lá 75%</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#A32D2D">
+      <div class="swatch-box" style="background:rgba(163,45,45,0.75)"></div>
+      <div class="swatch-info"><div class="swatch-name">Bar âm (TT &lt; KH)</div><div class="swatch-hex">rgba(163,45,45,0.75)</div><div class="swatch-role">Chênh lệch &lt; 0 · đỏ 75%</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
   <div class="adm note">
-    <div class="adm-title">Setup Conditional Formatting màu bar</div>
+    <div class="adm-title">Setup Conditional Formatting</div>
     <div class="adm-body">
       Format pane → Bars → Colors → <strong>fx</strong> → Rules:<br>
-      · If value &gt;= 0 → màu <code>#0F6E56</code> (xanh)<br>
-      · If value &lt; 0 → màu <code>#A32D2D</code> (đỏ)
+      · If <code>Chênh Lệch Tháng</code> ≥ 0 → màu <code>rgba(15,110,86,0.75)</code><br>
+      · If <code>Chênh Lệch Tháng</code> &lt; 0 → màu <code>rgba(163,45,45,0.75)</code>
     </div>
   </div>
 </div>
@@ -618,11 +921,28 @@
   <div class="adm note">
     <div class="adm-title">Setup Visual</div>
     <div class="adm-body">
-      Visual: <strong>Bar Chart</strong> (nằm ngang)<br>
-      Y-axis: cột <code>Quarter Label</code> (calculated column)<br>
-      X-axis: <code>% TH Theo Quý</code> → Format: Percentage<br>
-      Thêm <strong>Constant Line</strong> = 1 (100%) làm mục tiêu<br>
-      Conditional formatting màu bar theo Rules: ≥ 1 → cam, ≥ 0.9 → xanh, &lt; 0.9 → đỏ
+      Visual: <strong>Bar Chart</strong> nằm ngang · Y-axis: <code>Quarter Label</code> · X-axis: <code>% TH Theo Quý</code> (Percentage)<br>
+      Thêm <strong>Constant Line</strong> = 1 (100%) làm mục tiêu · Conditional formatting màu bar theo Rules bên dưới
+    </div>
+  </div>
+
+  <hr class="divider">
+  <h2>Màu Chart 5 — % Theo Quý</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#E8611A">
+      <div class="swatch-box" style="background:#E8611A"></div>
+      <div class="swatch-info"><div class="swatch-name">Vượt KH (≥ 100%)</div><div class="swatch-hex">#E8611A</div><div class="swatch-role">% TH ≥ 100% · cam</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#0F6E56">
+      <div class="swatch-box" style="background:#0F6E56"></div>
+      <div class="swatch-info"><div class="swatch-name">Đạt (90–100%)</div><div class="swatch-hex">#0F6E56</div><div class="swatch-role">90% ≤ % TH &lt; 100% · xanh lá</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#A32D2D">
+      <div class="swatch-box" style="background:#A32D2D"></div>
+      <div class="swatch-info"><div class="swatch-name">Dưới KH (&lt; 90%)</div><div class="swatch-hex">#A32D2D</div><div class="swatch-role">% TH &lt; 90% · đỏ</div></div>
+      <span class="swatch-copy">Copy</span>
     </div>
   </div>
 </div>
@@ -636,7 +956,6 @@
   </div>
 
   <h2>Trạng Thái Tháng</h2>
-  <p>Trả về text label trạng thái từng tháng — dùng Conditional Formatting màu chữ theo text.</p>
   <div class="code-block">
     <div class="code-label">DAX — Measure</div>
     <button class="copy-btn" data-target="c20">Copy</button>
@@ -657,7 +976,7 @@
 
   <h2>Cấu trúc Table Visual</h2>
   <table class="data-table">
-    <thead><tr><th>Thứ tự</th><th>Cột / Measure</th><th>Nguồn</th><th>Format</th></tr></thead>
+    <thead><tr><th>#</th><th>Cột / Measure</th><th>Nguồn</th><th>Format</th></tr></thead>
     <tbody>
       <tr><td>1</td><td>Tháng</td><td>Cột gốc</td><td>MM/yyyy</td></tr>
       <tr><td>2</td><td>Kế hoạch</td><td>Cột gốc</td><td>Decimal, 2 chữ số</td></tr>
@@ -670,15 +989,29 @@
     </tbody>
   </table>
 
+  <hr class="divider">
+  <h2>Màu Bảng Chi Tiết</h2>
+  <div class="color-grid">
+    <div class="swatch" data-hex="#F5F4F1">
+      <div class="swatch-box" style="background:#F5F4F1"></div>
+      <div class="swatch-info"><div class="swatch-name">Header background</div><div class="swatch-hex">#F5F4F1</div><div class="swatch-role">Nền dòng header table</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+    <div class="swatch" data-hex="#5F5E5A">
+      <div class="swatch-box" style="background:#5F5E5A"></div>
+      <div class="swatch-info"><div class="swatch-name">Header text</div><div class="swatch-hex">#5F5E5A</div><div class="swatch-role">Màu chữ header · cột Tháng</div></div>
+      <span class="swatch-copy">Copy</span>
+    </div>
+  </div>
   <div class="adm tip">
-    <div class="adm-title">Conditional Formatting màu chữ Trạng Thái</div>
+    <div class="adm-title">Conditional Formatting màu chữ cột Trạng Thái</div>
     <div class="adm-body">
-      Format → Cell elements → Font color → Rules:<br>
-      · "Vượt KH" → <code>#E8611A</code><br>
-      · "Đạt" → <code>#0F6E56</code><br>
-      · "Dưới KH" → <code>#A32D2D</code><br>
-      · "Chờ TT" → <code>#1B3A6B</code><br>
-      · "Chưa có" → <code>#888888</code>
+      Format → Cell elements → Font color → Rules (theo giá trị text):<br>
+      · "Vượt KH" → <strong>#E8611A</strong> (cam)<br>
+      · "Đạt" → <strong>#0F6E56</strong> (xanh lá)<br>
+      · "Dưới KH" → <strong>#A32D2D</strong> (đỏ)<br>
+      · "Chờ TT" → <strong>#1B3A6B</strong> (navy)<br>
+      · "Chưa có" → <strong>#888888</strong> (xám)
     </div>
   </div>
 </div>
@@ -696,7 +1029,7 @@
       <div class="step-num">1</div>
       <div class="step-body">
         <strong>Kiểm tra kiểu dữ liệu cột Tháng</strong>
-        <p>Vào Power Query → đảm bảo cột <code>Tháng</code> là kiểu <strong>Date</strong> (không phải Text). Nếu chưa đúng thì đổi type trước khi load.</p>
+        <p>Vào Power Query → đảm bảo cột <code>Tháng</code> là kiểu <strong>Date</strong>. Nếu chưa đúng thì đổi type trước khi load.</p>
       </div>
     </div>
     <div class="step">
@@ -709,29 +1042,36 @@
     <div class="step">
       <div class="step-num">3</div>
       <div class="step-body">
-        <strong>Tạo tất cả Measures</strong>
-        <p>Home → New measure → paste lần lượt từng measure. Tạo theo đúng thứ tự trang 2 → 3 → 4 → 5 → 6 → 7 → 8 vì một số measures tham chiếu lẫn nhau (KPI % Thực Hiện cần KPI Tổng KH và KPI Tổng TT).</p>
+        <strong>Tạo tất cả Measures theo thứ tự</strong>
+        <p>Home → New measure → paste lần lượt từng measure từ trang KPI → Chart 1 → Chart 2 → ... → Bảng. Một số measures tham chiếu lẫn nhau nên cần đúng thứ tự.</p>
       </div>
     </div>
     <div class="step">
       <div class="step-num">4</div>
       <div class="step-body">
-        <strong>Thêm Slicer lọc năm</strong>
-        <p>Kéo cột <code>Tháng</code> vào Slicer → Format → chọn kiểu "Between" hoặc "Dropdown" → Power BI tự nhận là Date hierarchy (Year/Quarter/Month). Chọn level "Year" để lọc theo năm.</p>
+        <strong>Set màu Page Background</strong>
+        <p>Format page → Canvas background → Color: <strong>#F7F6F3</strong> · Transparency: 0%</p>
       </div>
     </div>
     <div class="step">
       <div class="step-num">5</div>
       <div class="step-body">
-        <strong>Format cột Tháng trên các chart</strong>
-        <p>Trên mỗi visual → X-axis → Format → chỉnh thành <code>MM/yyyy</code> để hiển thị đúng.</p>
+        <strong>Thêm Slicer lọc năm</strong>
+        <p>Kéo cột <code>Tháng</code> vào Slicer → chọn kiểu "Dropdown" → Power BI tự nhận Date hierarchy → chọn level <strong>Year</strong> để lọc theo năm.</p>
       </div>
     </div>
     <div class="step">
       <div class="step-num">6</div>
       <div class="step-body">
-        <strong>Áp dụng màu sắc đúng brand</strong>
-        <p>Navy: <code>#1B3A6B</code> · Cam: <code>#E8611A</code> · Xanh lá: <code>#0F6E56</code> · Đỏ: <code>#A32D2D</code> · Vàng: <code>#BA7517</code></p>
+        <strong>Format cột Tháng trên các chart</strong>
+        <p>Trên mỗi visual → X-axis → Format → chỉnh thành <code>MM/yyyy</code>.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">7</div>
+      <div class="step-body">
+        <strong>Áp dụng màu sắc theo từng chart</strong>
+        <p>Tham khảo mã màu ở mỗi trang chart tương ứng trong tài liệu này.</p>
       </div>
     </div>
   </div>
@@ -759,6 +1099,17 @@
       navigator.clipboard.writeText(text).then(function() {
         btn.textContent = 'Copied!';
         setTimeout(function() { btn.textContent = 'Copy'; }, 1800);
+      });
+    });
+  });
+
+  document.querySelectorAll('.swatch').forEach(function(sw) {
+    sw.addEventListener('click', function() {
+      var hex = this.getAttribute('data-hex');
+      var copySpan = this.querySelector('.swatch-copy');
+      navigator.clipboard.writeText(hex).then(function() {
+        copySpan.textContent = 'Copied!';
+        setTimeout(function() { copySpan.textContent = 'Copy'; }, 1600);
       });
     });
   });
